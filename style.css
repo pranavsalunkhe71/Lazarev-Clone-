@@ -1,0 +1,989 @@
+@font-face {
+    font-family: NeueHaasDisplayBold;
+    src: url(./fonts/NeueHaasDisplayBold.ttf);
+}
+
+@font-face {
+    font-family: NeueHaasDisplayRoman;
+    src: url(./fonts/NeueHaasDisplayRoman.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family: NeueHaasDisplayRoman;
+   
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #111111;
+     scrollbar-width: none;
+}
+
+nav {
+    width: 100%;
+    height: 12vh;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.4vw 7vw;
+    background-color: #111111;
+    align-items: flex-start;
+    z-index: 10;
+}
+
+nav img {
+    width: 10.6vw;
+    height: fit-content;
+
+}
+
+
+
+#nav-elements {
+    display: flex;
+    justify-content: center;
+    padding-top: 0.77vw;
+
+
+}
+
+#nav-elements h1 {
+    padding: 0vw 1.3vw;
+    font-family: NeueHaasDisplayRoman;
+    font-size: 0.8vw;
+    font-weight: 700;
+    margin-bottom: 8vh;
+}
+
+#nav-elements h5 {
+    margin: 2vh 0vh;
+    position: relative;
+    z-index: 10;
+    padding: 0vw 1.3vw;
+    display: none;
+    font-family: NeueHaasDisplayRoman;
+    font-size: 0.8vw;
+    font-weight: 500;
+    overflow: hidden;
+}
+
+#nav-elements h5 span {
+
+    display: inline-block;
+
+}
+
+#nav-btn {
+    margin-left: 2vw;
+    color: white;
+    background-color: #0da34e;
+    border: none;
+    border-radius: 50vw;
+    width: 9vw;
+    height: 2.4vw;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: NeueHaasDisplayRoman;
+
+
+}
+
+#nav-btn svg {
+    width: 1vw;
+}
+
+#nav-bottom {
+    height: 0vh;
+    width: 86%;
+    background-color: #111111;
+    position: absolute;
+    top: 100%;
+    position: absolute;
+    z-index: 9;
+    border-bottom: 2px solid #5c5d5d;
+
+}
+
+#page1 {
+    height: 100vh;
+    width: 100%;
+    background-color: #111111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#page1 h1 {
+    font-size: 6vw;
+    line-height: 6vw;
+    font-family: NeueHaasDisplayBold;
+
+}
+
+#page1 p {
+    text-align: center;
+    font-weight: 200;
+    font-family: NeueHaasDisplayRoman;
+    font-size: 1.3vw;
+    margin-top: 4vw;
+}
+
+#moving-div {
+
+    position: absolute;
+    bottom: 3%;
+    width: 44%;
+    white-space: nowrap;
+    padding: 1vw;
+    overflow: hidden;
+
+
+
+}
+
+#moving-div .move {
+    display: inline-block;
+    animation: mobe 10s linear infinite;
+
+
+}
+
+#moving-div .move img {
+    height: 3.5vw;
+    width: 3.5vw;
+    filter: brightness(0) invert(1);
+    margin: 0vw 1vw;
+
+
+}
+
+@keyframes mobe {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+
+        transform: translateX(-100%);
+    }
+}
+
+#blur-left {
+    height: 100%;
+    width: 20%;
+    background: linear-gradient(to left, transparent, #111111);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+}
+
+#blur-right {
+    height: 100%;
+    width: 20%;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    background: linear-gradient(to right, transparent, #111111);
+
+}
+
+
+#page2 {
+    height: 100vh;
+    width: 100%;
+    background-color: #111111;
+    position: relative;
+    padding: 0 6.9vw;
+    padding-bottom: 8vw;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgb(92, 92, 92);
+
+}
+
+#page2-left {
+    height: 100%;
+    width: 40%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 3vw 0vw;
+}
+
+#page2-left p {
+    font-size: 0.9rem;
+}
+
+#page2-left h5 {
+    text-align: justify;
+    width: 75%;
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+#page2-right {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.right-elem {
+    padding-bottom: 6rem;
+    padding-top: 2rem;
+    border-bottom: 1px solid rgb(92, 92, 92);
+
+}
+
+#page2-right .right-elem h1 {
+    text-transform: capitalize;
+    font-weight: 200;
+    font-size: 1.5rem;
+
+
+}
+
+#page2-right .right-elem img {
+    height: 7vw;
+    width: 7vw;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    opacity: 0;
+    scale: 0;
+
+
+}
+
+#page3 {
+    height: 100vh;
+    width: 100%;
+    background-color: #111111;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+#page3>video {
+    width: 86%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1.5vw;
+
+}
+
+#page3-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 1;
+}
+
+#page3-center h5 {
+    font-size: 1vw;
+    position: relative;
+    background-color: #0da34e;
+    height: 12vw;
+    width: 12vw;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+
+
+}
+
+#showreelvideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 10;
+    opacity: 0;
+    transform: scaleX(0.7) scaleY(0);
+    transform-origin: center;
+
+}
+
+#showreelvideo video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0;
+
+}
+
+
+
+
+
+
+
+#page4 {
+    background-color: #111111;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#top-boxes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    padding: 0 6.4vw;
+    padding-top: 10vw;
+
+}
+
+
+
+.top-box {
+
+    width: 190%;
+    height: 25vw;
+    background-color: #1f1f1f;
+    margin: 0.3vw;
+    border-radius: 1.3vw;
+    padding: 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.top-box video {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: inherit;
+    z-index: 0;
+    opacity: 0;
+}
+
+.top-box span,
+h1,
+p {
+    z-index: 2;
+}
+
+.top-box span {
+    color: #5c5d5d;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+}
+
+.content h1 {
+    font-size: 3.5vw;
+    font-weight: 900;
+}
+
+.content p {
+    color: #a2a2a2;
+    padding: 0.6vw 0;
+    font-size: 1.2vw;
+    font-weight: 500;
+}
+
+
+#middle-boxes {
+    width: 100%;
+    height: 40%;
+    background-color: #111111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.3vw;
+
+}
+
+.mid-box {
+    width: 43%;
+    height: 100%;
+    background-color: #1f1f1f;
+    margin: 0 0.3vw;
+    border-radius: 1.3vw;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 2vw;
+}
+
+.mid-box span {
+    color: #5c5d5d;
+}
+
+.mid-box .content h1 {
+    font-size: 3vw;
+    font-weight: 900;
+
+}
+
+.mid-box .content p {
+    color: #a2a2a2;
+    padding: 0.6vw 0;
+    font-size: 1.2vw;
+    font-weight: 500;
+
+}
+
+
+
+#last-box {
+    width: 86%;
+    height: 90vw;
+    background-image: url(./images/last-box\ background.webp);
+    background-repeat: no-repeat;
+    background-position: -25vw -25vw;
+    background: #111111 url("./images/last-box background.webp") center / cover no-repeat;
+    object-fit: stretch;
+    border-radius: 1vw;
+    display: flex;
+    background-color: #111111;
+}
+
+#last-box #logo img {
+    width: 5vw;
+    filter: invert(1);
+}
+
+#last-box-first-half {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 50%;
+    padding: 1vw;
+}
+
+#last-box-first-half #text {
+    margin: 3vw 0;
+    margin-top: 5vw;
+}
+
+#last-box-first-half #text h1 {
+    font-size: 2.6vw;
+}
+
+#last-box-first-half #text p {
+    color: #a2a2a2;
+    font-size: 1.4vw;
+    font-weight: 900;
+}
+
+#last-box-buttons {
+    display: flex;
+    align-items: center;
+
+}
+
+.last-box-button {
+    display: flex;
+    margin: 0 1vw;
+    width: fit-content;
+    height: 2vw;
+    justify-content: center;
+
+}
+
+.last-box-button p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    padding: 1vw;
+    border-radius: 2vw;
+    background-color: white;
+    color: black;
+    font-size: 1vw;
+    font-weight: 700;
+}
+
+.last-box-button i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2vw;
+    border: 2px solid white;
+    padding: 1vw;
+    border-radius: 50vw;
+    background-color: white;
+    color: black;
+
+    font-size: 1.5vw;
+    font-weight: 700;
+}
+
+
+#last-box-second-half {
+    display: flex;
+    justify-content: flex-start;
+    width: 50%;
+    padding: 1vw;
+    gap: 1vw;
+    align-items: flex-end;
+
+}
+
+#last-box-img {
+    overflow: hidden;
+}
+
+#last-box-second-half img {
+    width: 6vw;
+    height: 6vw;
+    overflow: hidden;
+}
+
+#last-box-second-half-text {
+    border-top: 1px solid white;
+    width: max-content;
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+
+}
+
+#last-box-second-half-text {
+    border-top: 1px solid white;
+    width: max-content;
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    margin-bottom: 3vw;
+    padding-top: 0.5vw;
+
+}
+
+#last-box-second-half-text h6 {
+    font-size: 1vw;
+    display: flex;
+    text-transform: uppercase;
+}
+
+#last-box-second-half-text i {
+    font-size: 2vw;
+    display: flex;
+    text-transform: uppercase;
+    overflow: hidden;
+    display: inline-flex;
+    transform-origin: center;
+}
+
+
+#page5 {
+    min-height: 100vh;
+    width: 100%;
+    margin-top: 28vw;
+    display: flex;
+    justify-content: space-around;
+    padding: 0 1vw;
+     background-color: #111111;
+    border-top: 1px solid rgb(92, 92, 92);
+
+}
+
+
+#Page5Section1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 20vw;
+    height: 4vw;
+    background-color: #4f5bff;
+    font-size: 1.2vw;
+    text-transform: uppercase;
+    padding: 0 3vw;
+    border-radius: 10vw;
+    font-weight: 900;
+    gap: 1vw;
+    position: sticky;
+    top: 7vw;
+    margin: 3.4vw;
+
+
+}
+
+
+#Page5Section1 i {
+    font-size: 1.7vw;
+
+}
+
+.Page5Section h1 {
+    width: 100%;
+    height: 22vh;
+    font-size: 2.3vw;
+
+}
+
+.Page5VideoAnimation {
+    border-top: 2px solid transparent;
+    padding: 3vw 0;
+}
+
+.Page5VideoAndText {
+
+    padding-top: 5vw;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.Page5VideoAndText p {
+    font-size: 1.28vw;
+    color: #909090;
+
+
+}
+
+.Page5VideoAndText video {
+    width: 100%;
+    height: 60%;
+    position: absolute;
+    z-index: 2;
+    object-fit: cover;
+    bottom: 6vw;
+
+}
+
+
+
+
+#page6 {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+     background-color: #111111;
+     position: relative;
+}
+
+
+#Page6StickyButton {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+#Page6StickyButton button {
+    background-color: #0da34e;
+    border: none;
+    width: 17vw;
+    height: 4vw;
+    border-radius: 10vw;
+    font-size: 0.89vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    position: sticky;
+    top: 7vw;
+    margin-top: 62vh;
+
+}
+
+
+#Page6SecondPart {
+    width: 70%;
+    margin: 5.9vw;
+}
+
+#Page6SecondPart>h1 {
+    font-size: 4.5vw;
+    font-weight: 600;
+    margin: 3.44vw 0;
+    font-family: NeueHaasDisplayBold;
+}
+
+#Page6SecondPart h2 {
+    font-size: 2.4vw;
+    font-weight: 200;
+}
+
+#Page6-UI-UX {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 3vw;
+    font-weight: 900;
+    margin-top: 5vw;
+    padding-top: 1vw;
+    margin-bottom: 3.5vw;
+    border-top: 2px solid white;
+}
+
+#Page6-UI-UX i {
+    font-size: 2.4vw;
+    width: 3.8vw;
+    height: 3.8vw;
+    font-weight: 100;
+    border: 1px solid #909090;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Page6-UI-UX-Component {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 4fr 1fr;
+    padding: 1.5vw 0;
+    padding-bottom: 3.3vw;
+    border-top: 2px solid #282929;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.Page6-UI-UX-Component:hover {
+    border-color: white;
+}
+
+.Page6-UI-UX-Hover {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #1f1f1f;
+    transition: all ease 0.5s;
+    top: 0;
+    transform: translateY(-100%);
+    opacity: 0;
+}
+
+.Page6-UI-UX-Component:hover .Page6-UI-UX-Hover {
+    opacity: 1;
+    transform: translateY(0%);
+    border-top: 2px solid white;
+
+}
+
+.Page6-UI-UX-Component:hover h1 {
+    padding-left: 1vw;
+    transition: all ease-out 0.3s;
+}
+
+.Page6-UI-UX-Component:hover i {
+    transition: all ease-out 0.3s;
+    padding-right: 1vw;
+}
+
+.Page6-UI-UX-Component h1 {
+    font-size: 1.6vw;
+    font-weight: 100;
+    left: 0;
+
+
+
+
+}
+
+.Page6-UI-UX-Component p {
+    font-size: 1vw;
+    padding-left: 2vw;
+    font-weight: 500;
+
+
+
+}
+
+.Page6-UI-UX-Component i {
+    display: flex;
+    justify-content: flex-end;
+    z-index: 3;
+}
+
+#Page6ProductDesign {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 3vw;
+    font-weight: 900;
+    margin-top: 1vw;
+    padding-top: 1vw;
+    margin-bottom: 3.5vw;
+    border-top: 2px solid white;
+}
+
+#Page6ProductDesign i {
+    font-size: 2.4vw;
+    width: 3.8vw;
+    height: 3.8vw;
+    font-weight: 100;
+    border: 1px solid #909090;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+summary::marker {
+    content: "  ";
+    display: none;
+}
+
+#page7 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 5vw 4vw;
+}
+
+#page7UpperBox {
+    width: 100%;
+    min-height: 70vh;
+    background-color: white;
+    display: flex;
+    padding: 5vw 4vw;
+}
+
+#Page7FirstHalf {
+    width: 50%;
+}
+
+#Page7FirstHalf>h1,
+#Page7SecondHalf>p {
+    color: black;
+
+}
+
+#Page7FirstHalf h1 {
+    font-size: 3vw;
+    font-weight: 900;
+}
+
+#Page7SecondHalf {
+    width: 50%;
+    display: flex;
+
+}
+
+#Page7SecondHalf p {
+    font-size: 1.7vw;
+    font-weight: 100;
+}
+
+#page7LowerBox {
+    width: 100%;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: 2fr 2fr 0.8fr 1fr 0.8fr;
+    border-top: 1px solid #e3e2e3;
+
+}
+
+.page7LowerBoxContent:first-of-type {
+    border-left: none;
+}
+
+.page7LowerBoxContent {
+    border-left: 1px solid #e3e2e3;
+
+}
+
+.page7LowerBoxContent h6 {
+    margin-top: 2vw;
+    margin-left: 0.3vw;
+    color: black;
+    font-size: 1vw;
+    padding-bottom: 3vw;
+}
+
+.page7LowerBoxContent>p {
+    width: 16vw;
+    height: 2.8vw;
+    background: #111;
+    color: white;
+    border-radius: 10vw;
+    display: flex;
+    align-items: center;
+    gap: 0.8vw;
+    padding: 0 1vw;
+    margin: 0.3vw 0;
+    font-size: 1vw;
+    margin-left: 0.3vw;
+}
+
+.page7LowerBoxContent p>span {
+    width: 1.5vw;
+    height: 1.5vw;
+    background: #5c5d5d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.page7LowerBoxContent p:nth-of-type(1) {
+    transform: translateX(0%);
+}
+
+.page7LowerBoxContent p:nth-of-type(2) {
+    transform: translateX(10%);
+}
+
+.page7LowerBoxContent p:nth-of-type(3) {
+    transform: translateX(20%);
+}
+
+.page7LowerBoxContent p:nth-of-type(4) {
+    transform: translateX(30%);
+}
+
+.page7LowerBoxContent p:nth-of-type(5) {
+    transform: translateX(40%);
+}
+
+.page7LowerBoxContent p:nth-of-type(6) {
+    transform: translateX(50%);
+}
+
+
+#page8 {
+    width: 100%;
+    height: 100vh;
+    background-color: #111;
+}
